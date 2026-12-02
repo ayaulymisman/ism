@@ -1,0 +1,20 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#f7f3ee;color:#3d3532;line-height:1.7}
+header{background:#b58c83;color:white;text-align:center;padding:65px 20px}
+header h1{font-size:42px;margin-bottom:12px;letter-spacing:2px}
+header p{font-size:17px}
+nav{background:#80645d;padding:15px;text-align:center}
+nav a{color:white;text-decoration:none;margin:0 16px;font-size:16px}
+nav a:hover{text-decoration:underline}
+main{padding:35px 20px}
+section{background:white;max-width:850px;margin:0 auto 30px;padding:35px;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.08)}
+h2{color:#a4776d;margin-bottom:20px;font-size:28px}
+section p{margin-bottom:16px}
+.project{margin-bottom:35px}
+.project:last-child{margin-bottom:0}
+.project img{display:block;width:100%;height:auto;margin:18px auto;border-radius:8px;border:1px solid #e5d9d4}
+.project p{background:#f7eeea;border-left:5px solid #b58c83;padding:18px;border-radius:5px}
+section a{color:#80645d}
+footer{background:#80645d;color:white;text-align:center;padding:22px 15px;margin-top:25px}
+footer p{margin:4px 0}
+@media(max-width:600px){header{padding:45px 15px}header h1{font-size:32px}nav a{display:inline-block;margin:5px 9px}section{padding:24px 20px}h2{font-size:24px}}
